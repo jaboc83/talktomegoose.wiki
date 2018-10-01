@@ -1,5 +1,4 @@
-Where's the enemy Jungler?
-
+* Where's the enemy Jungler? (@jaboc83)
 * How many wards do you have? (@jaboc83)
 * Did you buy a sweeper? (@jaboc83)
 * Check the mini map (@jaboc83)
